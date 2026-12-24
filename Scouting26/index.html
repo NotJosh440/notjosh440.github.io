@@ -734,7 +734,7 @@ Amazon Fire HD 10 800x1280 1.6-->
 
             d = document;
             inputs_list = [];
-            inputs_list.push(d.inputs.names1.value+d.inputs.names2.value).toString(36).padStart(3, 0);             //3
+            inputs_list.push(Number(d.inputs.names1.value+d.inputs.names2.value)).toString(36).padStart(3, 0);             //3
             // inputs_list.push(d.inputs.names3.value);
             inputs_list.push(Number(d.inputs.match.value).toString(36).padStart(2, 0));                             //2
             inputs_list.push(Number(d.inputs.teamnumber.value).toString(36).padStart(3, 0));                        //3
