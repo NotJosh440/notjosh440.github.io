@@ -734,7 +734,7 @@ Amazon Fire HD 10 800x1280 1.6-->
 
             d = document;
             inputs_list = [];
-            inputs_list.push(d.inputs.names1.value+d.inputs.names2.value).toString(36).padStart(3, 0));             //3
+            inputs_list.push(d.inputs.names1.value+d.inputs.names2.value).toString(36).padStart(3, 0);             //3
             // inputs_list.push(d.inputs.names3.value);
             inputs_list.push(Number(d.inputs.match.value).toString(36).padStart(2, 0));                             //2
             inputs_list.push(Number(d.inputs.teamnumber.value).toString(36).padStart(3, 0));                        //3
@@ -1217,7 +1217,7 @@ input[type="text"].initials {
             </tr>
             <tr><td class="leftAligned"><label style="color: #ffafd8; margin-bottom: 0px; text-align: left;">Depot Side</label></td><td style="text-align: center;"><label style="color: #ffafd8; margin-bottom: 0px; text-align: center;">Mid Field</label></td><td class="rightAligned"><label style="color: #ffafd8; margin-bottom: 0px; text-align: right;">Outpost Side</label></td></tr>
         </table>
-        <p id="locationP"><input type="range" id="location" name="location" min=0, max=1295></p>
+        <p id="locationP"><input type="range" id="location" name="location" min=0 max=1295></p>
         <p><input type="checkbox" id="noshow" name="noshow" value=1>
         <label for="noshow">No show</label></p>
         <br>
@@ -1887,7 +1887,6 @@ input[type="text"].initials {
 </script>
 </body>
 </html>
-
 
 
 
